@@ -1,5 +1,6 @@
 package com.example.diana132_30daysapp.model
 
+
 import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes
 

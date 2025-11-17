@@ -3,6 +3,7 @@ package com.example.diana132_30daysapp.model
 import com.example.diana132_30daysapp.R
 import com.example.diana132_30daysapp.model.Healthy
 
+
 object HealthyData {
 
     val habits = listOf(
