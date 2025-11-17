@@ -1,0 +1,94 @@
+<resources>
+    <string name="app_name">Healthy Habits</string>
+
+    <string name="habit1_title">Стакан воды утром</string>
+    <string name="habit1_desc">Помогает запустить обмен веществ и мягко пробудить организм.</string>
+
+    <string name="habit2_title">Утренняя растяжка</string>
+    <string name="habit2_desc">Снимает утреннюю скованность и заряжает энергией.</string>
+
+    <string name="habit3_title">Ранний отход ко сну</string>
+    <string name="habit3_desc">Дополнительные 30 минут сна улучшают самочувствие.</string>
+
+    <string name="habit4_title">Полезный завтрак</string>
+    <string name="habit4_desc">Дает энергию и снижает тягу к вредным перекусам.</string>
+
+    <string name="habit5_title">Прогулка 20 минут</string>
+    <string name="habit5_desc">Улучшает настроение и снижает стресс.</string>
+
+    <string name="habit6_title">День без сахара</string>
+    <string name="habit6_desc">Стабилизирует уровень энергии и уменьшает усталость.</string>
+
+    <string name="habit7_title">Лёгкая тренировка</string>
+    <string name="habit7_desc">Улучшает тонус мышц и работу сердца.</string>
+
+    <string name="habit8_title">Полезный обед</string>
+    <string name="habit8_desc">Домашняя еда помогает контролировать состав блюд.</string>
+
+    <string name="habit9_title">Фрукт вместо перекуса</string>
+    <string name="habit9_desc">Даёт натуральные витамины и снижает тягу к сладкому.</string>
+
+    <string name="habit10_title">Норма воды</string>
+    <string name="habit10_desc">Поддерживает кожу, мозг и уровень энергии.</string>
+
+    <string name="habit11_title">Глубокое дыхание</string>
+    <string name="habit11_desc">Снимает тревожность и помогает расслабиться.</string>
+
+    <string name="habit12_title">Час без экрана</string>
+    <string name="habit12_desc">Улучшает качество сна и облегчает засыпание.</string>
+
+    <string name="habit13_title">Полезный рецепт</string>
+    <string name="habit13_desc">Добавляет разнообразие и делает питание интереснее.</string>
+
+    <string name="habit14_title">Растяжка перед сном</string>
+    <string name="habit14_desc">Снимает напряжение и улучшает сон.</string>
+
+    <string name="habit15_title">Осознанный приём пищи</string>
+    <string name="habit15_desc">Помогает почувствовать насыщение вовремя.</string>
+
+    <string name="habit16_title">15 минут на улице</string>
+    <string name="habit16_desc">Свежий воздух улучшает концентрацию.</string>
+
+    <string name="habit17_title">Без кофе после обеда</string>
+    <string name="habit17_desc">Снижает риск бессонницы.</string>
+
+    <string name="habit18_title">Упражнения на пресс</string>
+    <string name="habit18_desc">Укрепляют корпус и улучшают осанку.</string>
+
+    <string name="habit19_title">Порядок в одном месте</string>
+    <string name="habit19_desc">Даёт ощущение контроля и спокойствия.</string>
+
+    <string name="habit20_title">Добавь зелень</string>
+    <string name="habit20_desc">Улучшает пищеварение и повышает ценность рациона.</string>
+
+    <string name="habit21_title">Медитация 10 минут</string>
+    <string name="habit21_desc">Успокаивает ум и снижает стресс.</string>
+
+    <string name="habit22_title">Отслеживание воды</string>
+    <string name="habit22_desc">Помогает поддерживать водный баланс.</string>
+
+    <string name="habit23_title">8000 шагов</string>
+    <string name="habit23_desc">Поддерживает здоровье сердца и активность.</string>
+
+    <string name="habit24_title">Полезный перекус</string>
+    <string name="habit24_desc">Защищает от вредных решений при голоде.</string>
+
+    <string name="habit25_title">Осанка</string>
+    <string name="habit25_desc">Снимает нагрузку со спины и улучшает походку.</string>
+
+    <string name="habit26_title">Меньше соли</string>
+    <string name="habit26_desc">Снижает отёки и улучшает работу сердца.</string>
+
+    <string name="habit27_title">Отключи уведомления</string>
+    <string name="habit27_desc">Освобождает внимание и снижает стресс.</string>
+
+    <string name="habit28_title">Новая полезная активность</string>
+    <string name="habit28_desc">Делает день интереснее и полезнее.</string>
+
+    <string name="habit29_title">Список благодарностей</string>
+    <string name="habit29_desc">Повышает настроение и помогает замечать хорошее.</string>
+
+    <string name="habit30_title">Новая привычка</string>
+    <string name="habit30_desc">Определи привычку, которую хочешь продолжать после 30 дней.</string>
+
+</resources>
